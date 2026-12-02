@@ -7,3 +7,7 @@ theme = 'PaperMod'
   description = '随便写写'
   ShowReadingTime = true
   ShowPostNavLinks = true
+  hideMeta = true
+
+[markup.goldmark.renderer]
+  hardLineBreaks = true
