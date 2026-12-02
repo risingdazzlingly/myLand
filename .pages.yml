@@ -13,9 +13,6 @@ content:
       - name: date
         label: 日期
         type: date
-        options:
-          time: true
-        default: now
       - name: draft
         label: 草稿
         type: boolean
