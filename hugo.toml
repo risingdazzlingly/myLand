@@ -5,7 +5,7 @@ theme = 'PaperMod'
 
 [params]
   description = '你愿意知晓梦的边界，抬起手，试图捂住那束眩目'
-  ShowReadingTime = true
+  ShowReadingTime = false
   ShowPostNavLinks = true
 
 [markup.goldmark.renderer]
