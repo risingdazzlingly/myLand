@@ -2,11 +2,13 @@ baseURL = 'https://risingdazzlingly.github.io/myLand/'
 languageCode = 'zh-cn'
 title = '晓梦眩目'
 theme = 'PaperMod'
+timeZone = 'America/Chicago'
 
 [params]
   description = '你愿意知晓梦的边界，抬起手，试图捂住那束眩目'
   ShowReadingTime = false
   ShowPostNavLinks = true
+  DateFormat = '2006-01-02 15:04'
 
 [markup.goldmark.renderer]
   hardWraps = true
