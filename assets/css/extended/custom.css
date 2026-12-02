@@ -1,12 +1,13 @@
 @font-face {
   font-family: "Noto Serif SC Local";
   src: url("/myLand/NotoSerifSC-SemiBold.woff2") format("woff2");
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
-body {
+.post-content,
+.entry-content {
   font-family: "Noto Serif SC Local", "Songti SC", "STSong", serif;
   font-weight: 600;
 }
