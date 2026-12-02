@@ -1,10 +1,10 @@
 baseURL = 'https://risingdazzlingly.github.io/myLand/'
 languageCode = 'zh-cn'
-title = 'myLand'
+title = '晓梦眩目'
 theme = 'PaperMod'
 
 [params]
-  description = '随便写写'
+  description = '你愿意知晓梦的边界，想要抬起手，试图捂住那束眩目'
   ShowReadingTime = true
   ShowPostNavLinks = true
   hideMeta = true
