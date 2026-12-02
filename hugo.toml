@@ -4,7 +4,7 @@ title = '晓梦眩目'
 theme = 'PaperMod'
 
 [params]
-  description = '你愿意知晓梦的边界，想要抬起手，试图捂住那束眩目'
+  description = '你愿意知晓梦的边界，抬起手，试图捂住那束眩目'
   ShowReadingTime = true
   ShowPostNavLinks = true
 
