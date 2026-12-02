@@ -10,4 +10,4 @@ theme = 'PaperMod'
   hideMeta = true
 
 [markup.goldmark.renderer]
-  hardLineBreaks = true
+  hardWraps = true
