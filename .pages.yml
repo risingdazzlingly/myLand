@@ -1,0 +1,25 @@
+content:
+  - name: posts
+    label: 文章
+    type: collection
+    path: content/posts
+    filename: "{year}-{month}-{day}-{hour}{minute}.md"
+    format: toml-frontmatter
+    delimiters: "+++"
+    fields:
+      - name: title
+        label: 标题
+        type: string
+      - name: date
+        label: 日期
+        type: date
+        options:
+          time: true
+        default: now
+      - name: draft
+        label: 草稿
+        type: boolean
+        default: false
+      - name: body
+        label: 正文
+        type: text
