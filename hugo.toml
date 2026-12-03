@@ -3,6 +3,7 @@ languageCode = 'zh-cn'
 title = '晓梦眩目'
 theme = 'PaperMod'
 timeZone = 'America/Chicago'
+copyright = '© 2026 晓梦眩目 · [risingdazzlingly@gmail.com](mailto:risingdazzlingly@gmail.com)'
 
 [params]
   description = '你愿意知晓梦的边界，抬起手，试图捂住那束眩目'
