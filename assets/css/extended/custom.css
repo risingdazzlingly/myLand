@@ -11,3 +11,9 @@
   font-family: "Noto Serif SC Local", "Songti SC", "STSong", serif;
   font-weight: 600;
 }
+
+.post-entry:active,
+.first-entry:active,
+.archive-entry:active {
+  transform: none !important;
+}
