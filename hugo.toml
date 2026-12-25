@@ -1,5 +1,5 @@
 baseURL = 'https://risingdazzlingly.github.io/myLand/'
-languageCode = 'zh-cn'
+locale = 'zh-cn'
 title = '晓梦眩目'
 theme = 'PaperMod'
 timeZone = 'America/Chicago'
